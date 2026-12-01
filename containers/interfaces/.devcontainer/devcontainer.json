@@ -1,0 +1,13 @@
+{
+    "name": "DAM 2º · Interfaces (WinForms)",
+    "image": "mcr.microsoft.com/devcontainers/dotnet:9.0",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-dotnettools.csdevkit",
+                "ms-dotnettools.csharp"
+            ]
+        }
+    },
+    "postCreateCommand": "dotnet --version"
+}

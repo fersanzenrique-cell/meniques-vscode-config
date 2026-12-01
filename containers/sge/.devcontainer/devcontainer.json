@@ -1,0 +1,10 @@
+{
+    "name": "DAM 2º · Sistemas de Gestión Empresarial",
+    "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+    "customizations": {
+        "vscode": {
+            "extensions": []
+        }
+    },
+    "postCreateCommand": "echo listo"
+}

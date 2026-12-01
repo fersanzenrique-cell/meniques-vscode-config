@@ -1,0 +1,42 @@
+{
+    "files.autoSave": "afterDelay",
+    "editor.minimap.enabled": false,
+    "livePreview.notifyOnOpenLooseFile": false,
+    "php.validate.executablePath": "",
+    "editor.lineNumbers": "relative",
+    "security.workspace.trust.untrustedFiles": "open",
+    "database-client.autoSync": true,
+    "editor.fontFamily": "Hack Nerd Font",
+    "workbench.settings.applyToAllProfiles": [
+        "editor.fontFamily"
+    ],
+    "chat.viewSessions.orientation": "stacked",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "jdk.telemetry.enabled": true,
+    "sqldeveloper.sqlHistory.historyLimit": 500,
+    "git.enableSmartCommit": true,
+    "git.autofetch": true,
+    "sqldeveloper.datagrid.fontFamily": "'Droid Sans Mono', monospace",
+    "application.shellEnvironmentResolutionTimeout": 30,
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "sqldeveloper.telemetry.enabled": true,
+    "git.confirmSync": false,
+    "cSpell.language": "es-ES",
+    "cSpell.languageSettings": [],
+    "redhat.telemetry.enabled": true,
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.colorTheme": "IKKI VSCode Light Theme",
+    "window.density.layout": "compact",
+    "workbench.iconTheme": "vscode-modern-icons",
+    "workbench.startupEditor": "none",
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "workbench.editor.showTabs": "single"
+}
