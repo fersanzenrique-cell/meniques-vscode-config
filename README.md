@@ -16,13 +16,17 @@ Configuración de VS Code compartible, en la misma línea que `meniques-nvim-con
 
 ## Contenedores
 
-| Asignatura | Estado |
+| Asignatura | Contenedor |
 |---|---|
 | Acceso a Datos | Java 21 |
 | Procesos | Java 21 |
 | Interfaces | .NET 9 (solo compilar; WinForms no se ejecuta en Linux) |
-| Ampliación de interfaces | Pendiente de definir stack |
-| Sistemas de Gestión Empresarial | Pendiente de definir stack |
+| Ampliación de interfaces | Node 22 + Angular CLI |
+| Sistemas de Gestión Empresarial (Digitalización) | Python 3.12 + Odoo 18.0 + PostgreSQL 16 (Vagrant fuera de contenedor) |
+
+Android (Moviles) no tiene contenedor: se usa Android Studio nativo.
+
+Docker corre en **WSL** en este equipo, así que los devcontainers deben arrancar desde WSL.
 
 ## Instalar
 

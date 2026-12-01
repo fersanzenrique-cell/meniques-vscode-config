@@ -1,5 +1,10 @@
 # DAM 2º · Ampliación de interfaces
 
-PENDIENTE: la carpeta no tiene código en el repo de 2º. Plantilla Java, ajustar cuando se defina el stack.
+Node 22 + Angular CLI. Para arrancar un proyecto Angular dentro del contenedor:
 
-Abrir: en VS Code, `Dev Containers: Reopen in Container`.
+```bash
+ng new mi-app --defaults --skip-git
+cd mi-app && ng serve --host 0.0.0.0
+```
+
+El puerto 4200 se reenvía al host. Requiere Docker en ejecución (en este equipo, Docker corre en WSL).

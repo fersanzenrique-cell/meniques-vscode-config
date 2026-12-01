@@ -1,12 +1,18 @@
 {
-    "name": "DAM 2º · Ampliación de interfaces",
-    "image": "mcr.microsoft.com/devcontainers/java:21",
+    "name": "DAM 2º · Ampliación de interfaces (Node + Angular)",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
     "customizations": {
         "vscode": {
             "extensions": [
-                "vscjava.vscode-java-pack"
+                "angular.ng-template",
+                "dbaeumer.vscode-eslint",
+                "esbenp.prettier-vscode",
+                "christian-kohler.npm-intellisense"
             ]
         }
     },
-    "postCreateCommand": "java -version"
+    "forwardPorts": [
+        4200
+    ],
+    "postCreateCommand": "npm install -g @angular/cli && ng version | head -3"
 }

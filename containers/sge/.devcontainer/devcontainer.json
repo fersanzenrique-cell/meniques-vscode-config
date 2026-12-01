@@ -1,10 +1,18 @@
 {
-    "name": "DAM 2º · Sistemas de Gestión Empresarial",
-    "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+    "name": "DAM 2º · Sistemas de Gestión Empresarial (Python + Odoo)",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
     "customizations": {
         "vscode": {
-            "extensions": []
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance"
+            ]
         }
     },
-    "postCreateCommand": "echo listo"
+    "forwardPorts": [
+        8069
+    ],
+    "postCreateCommand": "python --version"
 }
